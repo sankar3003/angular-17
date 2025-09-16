@@ -1,0 +1,11 @@
+<p>signal works!</p>
+<ul *ngFor='let dd of userSignal()'>
+  <li class="li">{{dd}}</li>
+</ul>
+{{total()}}
+
+
+counter {{counter()}}
+
+<button (click)="updateCounter('inc')"> Increment </button> <br>
+<button (click)="updateCounter('dec')"> Decrement </button>
